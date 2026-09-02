@@ -16,6 +16,8 @@ people <- read.csv("https://www.dropbox.com/s/9peixi25lz9hjxl/people.csv?dl=1")
 species <- read.csv2("https://www.dropbox.com/s/0cg5qnab78cb4ef/species.csv?dl=1")
 specimen <- read.csv2("https://www.dropbox.com/s/mud8ybbdwx8n4rk/specimen.csv?dl=1")
 
+# Load from Nextcloud
+
 #Tabellen combineren
 specimen %>%
   # mutate(date = as.Date(date)) %>% 
